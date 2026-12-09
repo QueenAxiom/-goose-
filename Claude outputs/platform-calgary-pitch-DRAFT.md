@@ -95,7 +95,7 @@ Backup if the Wi-Fi fails: the 5 finished demo sites on a USB stick.
 ## Slide 7 — The ask
 
 **I'm not asking for cash. I'm asking for partners to scale.**
-I do not believe that to get something started, I should wait two years to be accepted for a grant.
+I do not believe that to get something started, I should wait two years to be accepted for a grant. I've lived with the government giving me money, and I've lived without.
 1. **Compute:** cloud credit programs (AWS, Google, Microsoft startup credits) or hardware partners.
 2. **Introductions:** to the Platform Calgary programs and advisors that fit.
 3. **[ ]:** your third ask.
