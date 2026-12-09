@@ -25,7 +25,7 @@ Before the meeting: turn **Stripe** to live, and connect **Calendly**.
 **Axiom Enterprises.** Calgary, Alberta.
 Six brands: EmpoweredAtHome.com, EverythingInternet.ca, SchmucksDebate.com, AlanGooding.ca, SuperGrok.ca, EverythingClaude.ca.
 
-Say: "I'm looking for partners. I don't care about cash. I can operate this on a pensioner's income. What I have is scalable. And the only difference is how fast it grows. And that is dependent on compute power."
+Say: "I'm looking for partners. I don't care about cash. I can operate this on a pensioner's income. What I have is scalable. And the only difference is how fast it grows. And that is dependent on compute power. Compute power is the bare minimum I've come here for."
 
 ---
 
