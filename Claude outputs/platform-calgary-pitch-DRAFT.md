@@ -42,7 +42,7 @@ Canadian small businesses with 5 to 50 staff (trades, clinics, law, accounting, 
 **A $499 website and automation setup, built by AI in minutes, with a human approving every change.**
 Then **$500–$2,000/month** for hosting, follow-up, booking and invoicing.
 
-It's good for almost any e-commerce industry.
+Example: a $499 website. It's good for almost any e-commerce industry.
 
 - The AI builds it.
 - A person says yes before anything changes.
